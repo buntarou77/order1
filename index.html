@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+    <style>
+        header{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            user-select: none;
+        }
+        .head{
+            align-items: center;
+            
+            display: flex;
+            justify-content: center;
+        }
+        .but{
+            display: flex;
+             border: 1px solid black;
+             border-radius: 30px;
+            width: 30px;
+             height: 30px;
+              background-color: black;
+            position:relative;
+            transition: all 0.2;
+        }
+        .but:hover{
+            background-color: green;
+        }
+
+    </style>
+    <main>
+        <header class="header">
+            <h1 >Успей кликнуть</h1>
+            <h3>Всего раз <span id="all-time">0</span></h3>
+            <h4>Ты попал <span id="you">0</span></h4>
+        </header>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
